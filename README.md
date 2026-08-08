@@ -8,7 +8,7 @@
 A **multi-agent** job hunting **operating system** with **LangGraph, OpenAI SDK, Next.js, Postgres**  to research company information and generate personalized cover letters and outreach messages to hiring personnel.
 
 - **[Papersy](https://github.com/lesteuai/papersy)**\
-**Built** an **agentic AI** workspace with **SvelteKit, RAG, OpenAI SDK, LangChain, Postgres**, enabling multi-session collaboration that grounds its responses in verifiable source documents.
+**Built** an **agentic** cowork platform with **SvelteKit, RAG, OpenAI SDK, LangChain, Postgres**, enabling collaboration with **AI** that grounds its responses in verifiable source documents.
 
 - **[AuTuber](https://github.com/bachsofttrick/AuTuber)**\
 **Built** an **agentic AI** stage hand for streamers with **OpenAI SDK, React, Nemotron 3, OBS** end-to-end to control your streaming tools and match the moment.
