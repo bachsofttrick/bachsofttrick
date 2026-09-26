@@ -10,7 +10,7 @@ A **multi-agent** job hunting **operating system** with **LangGraph, OpenAI SDK,
 - **[Papersy](https://github.com/lesteuai/papersy) - [Demo](https://papersy.lesteuai.com/)**\
 **Built** an **agentic** cowork platform with **SvelteKit, RAG, OpenAI SDK, LangChain, Postgres**, enabling collaboration with **AI** that grounds its responses in verifiable source documents.
 
-- **[AuTuber](https://github.com/bachsofttrick/AuTuber)**\
+- **[AuTuber](https://github.com/bachsofttrick/AuTuber) - [Demo](https://autuber.lesteuai.com/)**\
 **Built** an **agentic AI** stage hand for streamers with **OpenAI SDK, React, Nemotron 3, OBS** end-to-end to control your streaming tools and match the moment.
 
 - **[Object Detection and Monitoring through UAV](https://github.com/bachsofttrick/dronectrl-with-tracking)**\
