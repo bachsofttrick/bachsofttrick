@@ -1,8 +1,7 @@
 ![](prod.jpg)
+**[My homepage](https://bachsofttrick.github.io/)**
 
 ## Projects
-- **[Homepage](https://github.com/bachsofttrick/bachsofttrick.github.io)**
-
 **AI PROJECTS**
 - **[Tasty AI](https://github.com/lesteuai/deardish-fastapi) - [Live](https://tastyai.lesteuai.com/)**
   - **Built** an **AI agent** that helps people with health challenges adapt recipes to their dietary profiles, with **SvelteKit, Vercel AI SDK, Vercel, Cloudflare R2, Postgres**.
